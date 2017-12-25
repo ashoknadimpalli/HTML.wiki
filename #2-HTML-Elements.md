@@ -135,9 +135,67 @@ Result :
 ***
 
 
-**Text Fromatting**
+**Text Formatting**
 
-We often tend to draw attention of a reader to certain words within a sentence. This can achieved by turning the words or sentence to bold / italicize the words or a group of words in a sentence by using the strong or em tag.
+We often tend to draw attention of a reader to certain words within a sentence. This can achieved by turning the words or sentence to **bold / italicize** the words or a group of words in a sentence by using the strong or em tag.
 
 ```
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Bold Italics </title>
+    </head>
+    
+    <body>
+        
+        <h3> Bold </h3>
+        
+        <p> Mahatma Gandhi is considered <strong> Father of the Nation </strong> in India. </p>
+        
+        <h3> Italics </h3>
+        
+        <p> Mahatma Gandhi is considered <em> Father of the Nation </em> in India. </p>
+        
+        <h3> Mark </h3>
+        
+        <p> Mahatma Gandhi is considered <mark> Father of the Nation </mark> in India. </p>
+        
+        <h3> Delete a word </h3>
+        
+        <p> I like <del>superman</del> spiderman </p>
+        
+        <h3> Insert a word </h3>
+        
+        <p> <ins> Mahatma Gandhi </ins> is the father of the nation. </p>
+        
+        <h3> Subscript </h3>
+        
+        <p> Humans cannot live witout H<sub> 2 </sub>O. </p>
+        
+        <h3> Superscript</h3>
+        
+        <p> I was born on 1<sup>st</sup> of Jan 2017.</p>
+        
+        <h3> Small </h3>
+        
+        <small> &copy; &#45; Tintin </small>
+        
+    </body>
+
+
+</html>
+
+```
+
+Result : 
+
+<img src="https://github.com/ashoknadimpalli/HTML/blob/master/TextFormatting.png" width=600px height=700px>
+
+
+***
+
+**Hyperlinks**
+
+Hyperlinks 
 
